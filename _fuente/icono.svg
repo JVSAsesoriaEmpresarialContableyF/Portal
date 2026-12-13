@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="fondo" cx="28%" cy="18%" r="95%">
+      <stop offset="0" stop-color="#8E2238"/>
+      <stop offset=".55" stop-color="#5B0E1E"/>
+      <stop offset="1" stop-color="#3A0812"/>
+    </radialGradient>
+    <radialGradient id="calor" cx="88%" cy="92%" r="45%">
+      <stop offset="0" stop-color="#7A4A16" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7A4A16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF1BF"/>
+      <stop offset=".45" stop-color="#E8C065"/>
+      <stop offset="1" stop-color="#A87420"/>
+    </linearGradient>
+    <linearGradient id="crema" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EFE2D6"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="50%" cy="62%" r="70%">
+      <stop offset="0" stop-color="#7A2236"/>
+      <stop offset=".6" stop-color="#3A0812"/>
+      <stop offset="1" stop-color="#1E0308"/>
+    </radialGradient>
+    <linearGradient id="rayo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6DC8C" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#F6DC8C" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1E0308" flood-opacity=".5"/>
+    </filter>
+    <clipPath id="puerta"><path d="M140 372 V214 A116 116 0 0 1 372 214 V372 Z"/></clipPath>
+  </defs>
+
+  <!-- fondo y marco -->
+  <rect width="512" height="512" rx="96" fill="url(#fondo)"/>
+  <rect width="512" height="512" rx="96" fill="url(#calor)"/>
+  <rect x="26" y="26" width="460" height="460" rx="74" fill="none" stroke="url(#oro)" stroke-width="3" opacity=".9"/>
+  <rect x="36" y="36" width="440" height="440" rx="66" fill="none" stroke="#E8C065" stroke-width="1" opacity=".25"/>
+
+  <!-- arco del portal -->
+  <g filter="url(#sombra)">
+    <path d="M140 372 V214 A116 116 0 0 1 372 214 V372 Z" fill="url(#luz)"/>
+    <g clip-path="url(#puerta)">
+      <path d="M256 98 L200 372 L312 372 Z" fill="url(#rayo)"/>
+      <path d="M256 98 L150 372 L176 372 Z" fill="url(#rayo)" opacity=".6"/>
+      <path d="M256 98 L336 372 L362 372 Z" fill="url(#rayo)" opacity=".6"/>
+    </g>
+    <!-- marco doble del arco -->
+    <path d="M140 372 V214 A116 116 0 0 1 372 214 V372" fill="none" stroke="url(#oro)" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M158 372 V216 A98 98 0 0 1 354 216 V372" fill="none" stroke="#E8C065" stroke-width="2" opacity=".55"/>
+    <!-- umbral -->
+    <rect x="122" y="368" width="268" height="9" rx="4.5" fill="url(#oro)"/>
+    <!-- clave del arco -->
+    <path d="M256 82 l12 16 -12 16 -12 -16z" fill="url(#oro)"/>
+    <circle cx="256" cy="98" r="3.5" fill="#FFF6D2"/>
+  </g>
+
+  <!-- JVS dentro del portal -->
+  <g transform="translate(179 292) scale(0.55)" filter="url(#sombra)">
+    <path fill="url(#crema)" d="M-3.99 35.72V32.03Q4.22 31.69 9.88 27.8Q15.54 23.9 18.45 14.76Q21.36 5.62 21.36 -9.99V-114.38Q21.36 -121.41 20.25 -124.73Q19.15 -128.06 15.9 -129.3Q12.650 -130.53 6.35 -130.72V-134.52Q10.56 -134.33 17.44 -134.14Q24.32 -133.95 31.84 -133.95Q39.37 -133.95 46.46 -134.14Q53.54 -134.33 58.22 -134.52V-130.72Q51.91 -130.53 48.66 -129.3Q45.41 -128.06 44.31 -124.73Q43.21 -121.41 43.21 -114.38V-44.84Q43.21 -37.05 43.07 -27.950Q42.94 -18.85 42.28 -10.3Q41.61 -1.75 39.98 4.75Q36.56 18.01 25.42 26.87Q14.29 35.72 -3.99 35.72Z M188.02 -134.52V-130.72Q184.26 -129.69 179.97 -125.57Q175.67 -121.45 172.22 -112.18L129.09 0.76Q128.33 0.72 127.51 0.7Q126.69 0.68 125.86 0.68Q125.06 0.68 124.24 0.7Q123.42 0.72 122.66 0.76L75.62 -118.56Q72.81 -125.67 69.33 -128.1Q65.85 -130.53 62.89 -130.72V-134.52Q67.3 -134.33 73.63 -134.14Q79.95 -133.95 86.07 -133.95Q93.94 -133.95 100.81 -134.14Q107.69 -134.33 111.91 -134.52V-130.72Q105.56 -130.53 102.22 -129.24Q98.88 -127.95 98.55 -124.62Q98.23 -121.3 100.74 -114.76L135.85 -22.99L132.51 -19.23L163.29 -100.09Q167.66 -111.64 167.58 -118.24Q167.5 -124.83 163.32 -127.68Q159.14 -130.53 151.24 -130.72V-134.52Q157.09 -134.33 162.77 -134.14Q168.45 -133.95 173.7 -133.95Q178.41 -133.95 181.79 -134.14Q185.17 -134.33 188.02 -134.52Z M236.97 -136.72Q247.04 -136.72 252.36 -134.48Q257.68 -132.24 261.67 -129.58Q263.95 -128.25 265.37 -127.59Q266.8 -126.92 268.13 -126.92Q270.03 -126.92 270.88 -129.01Q271.74 -131.1 272.31 -135.28H276.68Q276.49 -131.9 276.2 -127.26Q275.92 -122.63 275.82 -115.03Q275.73 -107.43 275.73 -95H271.36Q270.75 -104.39 267.2 -113.05Q263.64 -121.71 256.98 -127.26Q250.31 -132.81 239.82 -132.81Q230.09 -132.81 223.74 -127.03Q217.4 -121.26 217.4 -111.64Q217.4 -103.4 221.58 -97.76Q225.76 -92.11 233.07 -87.29Q240.39 -82.46 249.62 -76.53Q259.24 -70.49 266.78 -64.52Q274.32 -58.56 278.73 -51.3Q283.14 -44.04 283.14 -33.74Q283.14 -21.47 277.31 -13.41Q271.47 -5.36 261.82 -1.35Q252.17 2.66 240.58 2.66Q229.94 2.66 223.69 0.38Q217.44 -1.9 213.03 -4.37Q208.85 -7.03 206.57 -7.03Q204.67 -7.03 203.81 -4.94Q202.96 -2.85 202.39 1.33H198.02Q198.4 -2.85 198.49 -8.49Q198.59 -14.14 198.68 -23.22Q198.78 -32.3 198.78 -46.17H203.15Q203.91 -34.39 207.42 -24.17Q210.94 -13.95 218.25 -7.73Q225.57 -1.52 237.73 -1.52Q244.15 -1.52 249.64 -4.01Q255.13 -6.5 258.59 -11.82Q262.05 -17.140 262.05 -25.46Q262.05 -33.29 258.36 -39.12Q254.68 -44.95 248.12 -50.03Q241.57 -55.1 232.79 -60.42Q223.86 -66.04 216.07 -71.82Q208.28 -77.6 203.62 -85.12Q198.97 -92.64 198.97 -103.25Q198.97 -114.72 204.33 -122.15Q209.68 -129.58 218.39 -133.15Q227.09 -136.72 236.97 -136.72Z"/>
+  </g>
+
+  <!-- filete y rótulo -->
+  <rect x="150" y="402" width="212" height="2" rx="1" fill="url(#oro)" opacity=".9"/>
+  <text x="256" y="446" text-anchor="middle" font-family="Montserrat, Inter, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="9" fill="url(#oro)">PORTAL</text>
+</svg>
